@@ -1,7 +1,7 @@
 {
   "schema": "phi.watchtower.discovery-cache.v1",
   "version": 1,
-  "generatedAt": "2026-12-04T09:49:19.761Z",
+  "generatedAt": "2026-12-05T01:21:21.793Z",
   "status": "ok",
   "sources": [
     {
@@ -10,18 +10,70 @@
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson",
       "status": "ok",
       "accepted": 25,
-      "checkedAt": "2026-12-04T09:49:19.761Z"
+      "checkedAt": "2026-12-05T01:21:21.793Z"
     },
     {
       "id": "eonet",
       "name": "NASA EONET curated wildfires",
       "url": "https://eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&status=open&days=14&limit=100",
       "status": "ok",
-      "accepted": 5,
-      "checkedAt": "2026-12-04T09:49:19.761Z"
+      "accepted": 7,
+      "checkedAt": "2026-12-05T01:21:21.793Z"
     }
   ],
   "candidates": [
+    {
+      "id": "signal:earthquake:usgs-us6000ufsm",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 6.4 - Fiji region",
+      "summary": "Fiji region",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+      "sourceTimestamp": "2026-12-04T22:15:57.478Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000ufpy",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.0 - Prince Edward Islands region",
+      "summary": "Prince Edward Islands region",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
+      "sourceTimestamp": "2026-12-04T18:30:30.971Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000uflx",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.3 - 113 km WNW of Lata, Solomon Islands",
+      "summary": "113 km WNW of Lata, Solomon Islands",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
+      "sourceTimestamp": "2026-12-04T12:47:24.141Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000ufli",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.1 - west of Macquarie Island",
+      "summary": "west of Macquarie Island",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
+      "sourceTimestamp": "2026-12-04T11:07:07.348Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
     {
       "id": "signal:earthquake:usgs-us6000ufl5",
       "origin": "public-signal",
@@ -31,7 +83,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
       "sourceTimestamp": "2026-12-04T09:18:08.230Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -44,7 +96,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc",
       "sourceTimestamp": "2026-12-04T03:23:21.690Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -57,7 +109,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9",
       "sourceTimestamp": "2026-12-04T02:44:21.653Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -70,7 +122,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufg9",
       "sourceTimestamp": "2026-12-03T21:37:55.568Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -83,7 +135,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem",
       "sourceTimestamp": "2026-12-03T19:25:14.899Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -96,7 +148,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw",
       "sourceTimestamp": "2026-12-03T17:42:52.208Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -109,7 +161,20 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh",
       "sourceTimestamp": "2026-12-03T16:03:11.090Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000uflv",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.6 - northern Mid-Atlantic Ridge",
+      "summary": "northern Mid-Atlantic Ridge",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflv",
+      "sourceTimestamp": "2026-12-03T14:46:23.843Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -122,7 +187,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufb4",
       "sourceTimestamp": "2026-12-03T14:15:06.366Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -135,7 +200,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap",
       "sourceTimestamp": "2026-12-03T12:01:41.826Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -148,7 +213,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj",
       "sourceTimestamp": "2026-12-03T11:32:08.646Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -161,7 +226,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf",
       "sourceTimestamp": "2026-12-03T10:59:48.966Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -174,7 +239,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4",
       "sourceTimestamp": "2026-12-03T09:41:12.195Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -187,7 +252,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2",
       "sourceTimestamp": "2026-12-03T08:54:42.853Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -200,7 +265,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91",
       "sourceTimestamp": "2026-12-03T02:57:05.510Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -213,7 +278,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t",
       "sourceTimestamp": "2026-12-03T02:21:26.119Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -226,7 +291,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v",
       "sourceTimestamp": "2026-12-02T23:47:31.948Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -239,7 +304,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf6s",
       "sourceTimestamp": "2026-12-02T21:47:41.917Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -252,7 +317,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62",
       "sourceTimestamp": "2026-12-02T20:07:10.219Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -265,7 +330,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f",
       "sourceTimestamp": "2026-12-02T19:05:44.330Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -278,72 +343,46 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4y",
       "sourceTimestamp": "2026-12-02T18:20:21.809Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
     {
-      "id": "signal:earthquake:usgs-us6000uf4v",
+      "id": "signal:wildfire:eonet-EONET_26866",
       "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.0 - 30 km S of Mulatupo, Panama",
-      "summary": "30 km S of Mulatupo, Panama",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v",
-      "sourceTimestamp": "2026-12-02T17:45:12.082Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "signalType": "wildfire",
+      "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "summary": "Open wildfire record in NASA EONET.",
+      "sourceName": "NASA EONET wildfire catalog",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+      "sourceTimestamp": "2026-12-02T08:15:00.000Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
     {
-      "id": "signal:earthquake:usgs-us6000uf4e",
+      "id": "signal:wildfire:eonet-EONET_26865",
       "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.1 - West Chile Rise",
-      "summary": "West Chile Rise",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e",
-      "sourceTimestamp": "2026-12-02T16:51:04.571Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "signalType": "wildfire",
+      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "summary": "Open wildfire record in NASA EONET.",
+      "sourceName": "NASA EONET wildfire catalog",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
+      "sourceTimestamp": "2026-12-01T10:16:00.000Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
     {
-      "id": "signal:earthquake:usgs-us6000uf3p",
+      "id": "signal:wildfire:eonet-EONET_26867",
       "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.2 - 171 km NW of Tobelo, Indonesia",
-      "summary": "171 km NW of Tobelo, Indonesia",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p",
-      "sourceTimestamp": "2026-12-02T15:59:37.071Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-aka2026xvywrc",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.6 - 64 km N of Chickaloon, Alaska",
-      "summary": "64 km N of Chickaloon, Alaska",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc",
-      "sourceTimestamp": "2026-12-02T15:46:03.432Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us6000uf1n",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.0 - 21 km W of Pariaman, Indonesia",
-      "summary": "21 km W of Pariaman, Indonesia",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n",
-      "sourceTimestamp": "2026-12-02T13:17:48.163Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "signalType": "wildfire",
+      "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "summary": "Open wildfire record in NASA EONET.",
+      "sourceName": "NASA EONET wildfire catalog",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26867",
+      "sourceTimestamp": "2026-12-01T08:58:00.000Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -356,7 +395,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
       "sourceTimestamp": "2026-11-25T10:43:00.000Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -369,7 +408,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
       "sourceTimestamp": "2026-11-24T10:44:00.000Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -382,7 +421,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
       "sourceTimestamp": "2026-11-24T08:15:00.000Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -395,20 +434,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
       "sourceTimestamp": "2026-11-21T23:15:00.000Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:wildfire:eonet-EONET_26662",
-      "origin": "public-signal",
-      "signalType": "wildfire",
-      "title": "Wildfire White Oak Flat, Alleghany, Virginia",
-      "summary": "2 Miles NW from Clifton Forge, VA",
-      "sourceName": "NASA EONET wildfire catalog",
-      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
-      "sourceTimestamp": "2026-11-20T13:16:00.000Z",
-      "capturedAt": "2026-12-04T09:49:19.761Z",
+      "capturedAt": "2026-12-05T01:21:21.793Z",
       "status": "pending",
       "reviewNote": ""
     }
