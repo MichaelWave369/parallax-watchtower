@@ -1,7 +1,7 @@
 {
   "schema": "phi.watchtower.discovery-cache.v1",
   "version": 1,
-  "generatedAt": "2026-12-06T15:57:02.075Z",
+  "generatedAt": "2026-12-07T00:38:08.695Z",
   "status": "ok",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson",
       "status": "ok",
       "accepted": 25,
-      "checkedAt": "2026-12-06T15:57:02.075Z"
+      "checkedAt": "2026-12-07T00:38:08.695Z"
     },
     {
       "id": "eonet",
@@ -18,10 +18,75 @@
       "url": "https://eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&status=open&days=14&limit=100",
       "status": "ok",
       "accepted": 6,
-      "checkedAt": "2026-12-06T15:57:02.075Z"
+      "checkedAt": "2026-12-07T00:38:08.695Z"
     }
   ],
   "candidates": [
+    {
+      "id": "signal:earthquake:usgs-us6000ug5g",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.8 - 75 km SSE of Vilyuchinsk, Russia",
+      "summary": "75 km SSE of Vilyuchinsk, Russia",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g",
+      "sourceTimestamp": "2026-12-06T19:50:08.038Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000ug59",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.9 - 123 km ENE of Turpan, China",
+      "summary": "123 km ENE of Turpan, China",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59",
+      "sourceTimestamp": "2026-12-06T19:26:31.344Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000ug4w",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.0 - west of the Galapagos Islands",
+      "summary": "west of the Galapagos Islands",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
+      "sourceTimestamp": "2026-12-06T18:31:24.661Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000ug4r",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.2 - 57 km NW of Baa, Indonesia",
+      "summary": "57 km NW of Baa, Indonesia",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
+      "sourceTimestamp": "2026-12-06T17:33:57.347Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000ug4m",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.7 - Antarctic Peninsula",
+      "summary": "Antarctic Peninsula",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m",
+      "sourceTimestamp": "2026-12-06T16:17:48.233Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
     {
       "id": "signal:earthquake:usgs-us6000ug40",
       "origin": "public-signal",
@@ -31,7 +96,20 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40",
       "sourceTimestamp": "2026-12-06T13:50:44.061Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us6000ug3u",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.7 - 266 km ESE of Attu Station, Alaska",
+      "summary": "266 km ESE of Attu Station, Alaska",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3u",
+      "sourceTimestamp": "2026-12-06T13:24:50.716Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -44,7 +122,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
       "sourceTimestamp": "2026-12-06T12:47:38.883Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -57,7 +135,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j",
       "sourceTimestamp": "2026-12-06T12:21:33.670Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -70,7 +148,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i",
       "sourceTimestamp": "2026-12-06T12:17:48.594Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -83,7 +161,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f",
       "sourceTimestamp": "2026-12-06T11:40:27.895Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -96,7 +174,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a",
       "sourceTimestamp": "2026-12-06T10:00:06.288Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -109,7 +187,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36",
       "sourceTimestamp": "2026-12-06T09:12:24.603Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -122,7 +200,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p",
       "sourceTimestamp": "2026-12-06T07:15:49.423Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -135,7 +213,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
       "sourceTimestamp": "2026-12-06T06:03:19.431Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -148,7 +226,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08",
       "sourceTimestamp": "2026-12-05T22:23:46.613Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -161,7 +239,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
       "sourceTimestamp": "2026-12-05T21:55:39.475Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -174,7 +252,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
       "sourceTimestamp": "2026-12-05T20:28:38.763Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -187,7 +265,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
       "sourceTimestamp": "2026-12-05T19:22:37.150Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -200,7 +278,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
       "sourceTimestamp": "2026-12-05T15:45:13.519Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -213,7 +291,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
       "sourceTimestamp": "2026-12-05T13:55:59.572Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -226,7 +304,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
       "sourceTimestamp": "2026-12-05T13:06:22.298Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -239,7 +317,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
       "sourceTimestamp": "2026-12-05T12:46:55.631Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -252,7 +330,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
       "sourceTimestamp": "2026-12-05T10:40:51.235Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -265,85 +343,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
       "sourceTimestamp": "2026-12-05T09:17:40.229Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us6000ufwi",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.5 - 23 km W of Palora, Ecuador",
-      "summary": "23 km W of Palora, Ecuador",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi",
-      "sourceTimestamp": "2026-12-05T09:12:04.372Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us6000ufw1",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.5 - 131 km S of Severo-Kuril’sk, Russia",
-      "summary": "131 km S of Severo-Kuril’sk, Russia",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufw1",
-      "sourceTimestamp": "2026-12-05T07:12:36.496Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us6000ufvn",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 6.1 - southern East Pacific Rise",
-      "summary": "southern East Pacific Rise",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
-      "sourceTimestamp": "2026-12-05T05:49:35.412Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us6000ufuz",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.9 - 77 km ESE of Pangai, Tonga",
-      "summary": "77 km ESE of Pangai, Tonga",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
-      "sourceTimestamp": "2026-12-05T04:15:42.745Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us6000ufuw",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.7 - 232 km E of Lospalos, Timor Leste",
-      "summary": "232 km E of Lospalos, Timor Leste",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
-      "sourceTimestamp": "2026-12-05T03:36:38.309Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us6000ufui",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.5 - 77 km SSW of Severo-Kuril’sk, Russia",
-      "summary": "77 km SSW of Severo-Kuril’sk, Russia",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
-      "sourceTimestamp": "2026-12-05T02:36:30.262Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -356,7 +356,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
       "sourceTimestamp": "2026-12-02T08:15:00.000Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -369,7 +369,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
       "sourceTimestamp": "2026-12-01T10:16:00.000Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -382,7 +382,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26867",
       "sourceTimestamp": "2026-12-01T08:58:00.000Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -395,7 +395,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
       "sourceTimestamp": "2026-11-25T10:43:00.000Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -408,7 +408,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
       "sourceTimestamp": "2026-11-24T10:44:00.000Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -421,7 +421,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
       "sourceTimestamp": "2026-11-24T08:15:00.000Z",
-      "capturedAt": "2026-12-06T15:57:02.075Z",
+      "capturedAt": "2026-12-07T00:38:08.695Z",
       "status": "pending",
       "reviewNote": ""
     }
