@@ -1,72 +1,72 @@
 {
   "schema": "phi.watchtower.news-health.v1",
-  "generatedAt": "2026-12-18T13:10:24.566Z",
+  "generatedAt": "2026-12-18T22:16:42.637Z",
   "sources": [
     {
       "id": "nasa-news",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T13:10:24.566Z",
+      "lastSuccessAt": "2026-12-18T22:16:42.637Z",
       "lastFailureAt": "2026-12-16T21:18:36.854Z",
-      "attemptedAt": "2026-12-18T13:10:24.566Z",
+      "attemptedAt": "2026-12-18T22:16:42.637Z",
       "recordCount": 10,
       "message": "Metadata retrieved; underlying claims are not automatically verified.",
       "consecutiveFailures": 0,
-      "nextAttemptAt": "2026-12-18T19:10:24.566Z"
+      "nextAttemptAt": "2026-12-19T04:16:42.637Z"
     },
     {
       "id": "un-geneva",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T13:10:24.566Z",
+      "lastSuccessAt": "2026-12-18T22:16:42.637Z",
       "lastFailureAt": null,
-      "attemptedAt": "2026-12-18T13:10:24.566Z",
+      "attemptedAt": "2026-12-18T22:16:42.637Z",
       "recordCount": 10,
       "message": "Metadata retrieved; underlying claims are not automatically verified.",
       "consecutiveFailures": 0,
-      "nextAttemptAt": "2026-12-18T19:10:24.566Z"
+      "nextAttemptAt": "2026-12-19T04:16:42.637Z"
     },
     {
       "id": "ecb-press",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T13:10:24.566Z",
+      "lastSuccessAt": "2026-12-18T22:16:42.637Z",
       "lastFailureAt": null,
-      "attemptedAt": "2026-12-18T13:10:24.566Z",
+      "attemptedAt": "2026-12-18T22:16:42.637Z",
       "recordCount": 15,
       "message": "Metadata retrieved; underlying claims are not automatically verified.",
       "consecutiveFailures": 0,
-      "nextAttemptAt": "2026-12-18T19:10:24.566Z"
+      "nextAttemptAt": "2026-12-19T04:16:42.637Z"
     },
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T13:10:24.566Z",
+      "lastSuccessAt": "2026-12-18T22:16:42.637Z",
       "lastFailureAt": null,
-      "attemptedAt": "2026-12-18T13:10:24.566Z",
+      "attemptedAt": "2026-12-18T22:16:42.637Z",
       "recordCount": 30,
       "message": "Metadata retrieved; underlying claims are not automatically verified.",
       "consecutiveFailures": 0,
-      "nextAttemptAt": "2026-12-18T19:10:24.566Z"
+      "nextAttemptAt": "2026-12-19T04:16:42.637Z"
     },
     {
       "id": "federal-register",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T13:10:24.566Z",
+      "lastSuccessAt": "2026-12-18T22:16:42.637Z",
       "lastFailureAt": null,
-      "attemptedAt": "2026-12-18T13:10:24.566Z",
+      "attemptedAt": "2026-12-18T22:16:42.637Z",
       "recordCount": 20,
       "message": "Metadata retrieved; underlying claims are not automatically verified.",
       "consecutiveFailures": 0,
-      "nextAttemptAt": "2026-12-18T19:10:24.566Z"
+      "nextAttemptAt": "2026-12-19T04:16:42.637Z"
     },
     {
       "id": "usgs-earthquakes",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T13:10:24.566Z",
+      "lastSuccessAt": "2026-12-18T22:16:42.637Z",
       "lastFailureAt": null,
-      "attemptedAt": "2026-12-18T13:10:24.566Z",
+      "attemptedAt": "2026-12-18T22:16:42.637Z",
       "recordCount": 30,
       "message": "Metadata retrieved; underlying claims are not automatically verified.",
       "consecutiveFailures": 0,
-      "nextAttemptAt": "2026-12-18T19:10:24.566Z"
+      "nextAttemptAt": "2026-12-19T04:16:42.637Z"
     }
   ]
 }
