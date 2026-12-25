@@ -1,7 +1,7 @@
 {
   "schema": "phi.watchtower.discovery-cache.v1",
   "version": 1,
-  "generatedAt": "2026-12-25T14:16:49.023Z",
+  "generatedAt": "2026-12-25T23:11:49.469Z",
   "status": "ok",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson",
       "status": "ok",
       "accepted": 25,
-      "checkedAt": "2026-12-25T14:16:49.023Z"
+      "checkedAt": "2026-12-25T23:11:49.469Z"
     },
     {
       "id": "eonet",
@@ -18,10 +18,49 @@
       "url": "https://eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&status=open&days=14&limit=100",
       "status": "ok",
       "accepted": 7,
-      "checkedAt": "2026-12-25T14:16:49.023Z"
+      "checkedAt": "2026-12-25T23:11:49.469Z"
     }
   ],
   "candidates": [
+    {
+      "id": "signal:earthquake:usgs-us7000u8jv",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.5 - 199 km N of Palu, Indonesia",
+      "summary": "199 km N of Palu, Indonesia",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+      "sourceTimestamp": "2026-12-25T21:52:23.612Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u8i2",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.9 - 135 km SW of Puerto Madero, Mexico",
+      "summary": "135 km SW of Puerto Madero, Mexico",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+      "sourceTimestamp": "2026-12-25T15:18:16.354Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u8hq",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan",
+      "summary": "74 km E of Kyzyl-Eshme, Kyrgyzstan",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+      "sourceTimestamp": "2026-12-25T14:46:42.817Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
     {
       "id": "signal:earthquake:usgs-us7000u8gw",
       "origin": "public-signal",
@@ -31,7 +70,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
       "sourceTimestamp": "2026-12-25T11:45:56.417Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -44,7 +83,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
       "sourceTimestamp": "2026-12-25T09:16:36.739Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -57,7 +96,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
       "sourceTimestamp": "2026-12-25T03:29:13.181Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -70,7 +109,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
       "sourceTimestamp": "2026-12-25T02:47:09.136Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -83,7 +122,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
       "sourceTimestamp": "2026-12-24T23:00:23.005Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -96,7 +135,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg",
       "sourceTimestamp": "2026-12-24T17:35:11.036Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -109,7 +148,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
       "sourceTimestamp": "2026-12-24T16:59:57.192Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -122,7 +161,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
       "sourceTimestamp": "2026-12-24T16:23:53.844Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -135,7 +174,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu",
       "sourceTimestamp": "2026-12-24T15:25:17.666Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -148,7 +187,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
       "sourceTimestamp": "2026-12-24T14:41:51.035Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -161,7 +200,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
       "sourceTimestamp": "2026-12-24T14:37:12.397Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -174,7 +213,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
       "sourceTimestamp": "2026-12-24T14:22:39.831Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -187,7 +226,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6",
       "sourceTimestamp": "2026-12-24T12:47:37.365Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -200,7 +239,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
       "sourceTimestamp": "2026-12-24T07:40:46.161Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -213,7 +252,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
       "sourceTimestamp": "2026-12-24T07:03:57.071Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -226,7 +265,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
       "sourceTimestamp": "2026-12-24T05:55:15.373Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -239,7 +278,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
       "sourceTimestamp": "2026-12-24T05:23:15.754Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -252,7 +291,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
       "sourceTimestamp": "2026-12-24T04:06:29.632Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -265,7 +304,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890",
       "sourceTimestamp": "2026-12-24T02:04:11.887Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -278,7 +317,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z",
       "sourceTimestamp": "2026-12-24T01:55:45.185Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -291,7 +330,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
       "sourceTimestamp": "2026-12-23T22:20:50.416Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -304,46 +343,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
       "sourceTimestamp": "2026-12-23T21:58:43.146Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u85u",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.1 - 124 km S of Kokopo, Papua New Guinea",
-      "summary": "124 km S of Kokopo, Papua New Guinea",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
-      "sourceTimestamp": "2026-12-23T20:12:15.246Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u83r",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.3 - South Sandwich Islands region",
-      "summary": "South Sandwich Islands region",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r",
-      "sourceTimestamp": "2026-12-23T16:21:55.041Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u83i",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.9 - 71 km SSE of Copiapó, Chile",
-      "summary": "71 km SSE of Copiapó, Chile",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
-      "sourceTimestamp": "2026-12-23T15:57:04.809Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -356,7 +356,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
       "sourceTimestamp": "2026-12-19T11:11:00.000Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -369,7 +369,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
       "sourceTimestamp": "2026-12-15T16:30:00.000Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -382,7 +382,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
       "sourceTimestamp": "2026-12-15T13:49:00.000Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -395,7 +395,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
       "sourceTimestamp": "2026-12-15T13:49:00.000Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -408,7 +408,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27300",
       "sourceTimestamp": "2026-12-15T13:48:00.000Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -421,7 +421,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27421",
       "sourceTimestamp": "2026-12-15T10:30:00.000Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -434,7 +434,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27422",
       "sourceTimestamp": "2026-12-14T12:10:00.000Z",
-      "capturedAt": "2026-12-25T14:16:49.023Z",
+      "capturedAt": "2026-12-25T23:11:49.469Z",
       "status": "pending",
       "reviewNote": ""
     }
