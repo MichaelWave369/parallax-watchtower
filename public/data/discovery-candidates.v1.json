@@ -1,7 +1,7 @@
 {
   "schema": "phi.watchtower.discovery-cache.v1",
   "version": 1,
-  "generatedAt": "2026-12-31T23:53:20.746Z",
+  "generatedAt": "2027-01-01T15:21:57.063Z",
   "status": "ok",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson",
       "status": "ok",
       "accepted": 25,
-      "checkedAt": "2026-12-31T23:53:20.746Z"
+      "checkedAt": "2027-01-01T15:21:57.063Z"
     },
     {
       "id": "eonet",
@@ -18,10 +18,62 @@
       "url": "https://eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&status=open&days=14&limit=100",
       "status": "ok",
       "accepted": 1,
-      "checkedAt": "2026-12-31T23:53:20.746Z"
+      "checkedAt": "2027-01-01T15:21:57.063Z"
     }
   ],
   "candidates": [
+    {
+      "id": "signal:earthquake:usgs-us7000u9qy",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.6 - 257 km WNW of Houma, Tonga",
+      "summary": "257 km WNW of Houma, Tonga",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+      "sourceTimestamp": "2027-01-01T08:21:52.777Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9qv",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.5 - 297 km ESE of Katobu, Indonesia",
+      "summary": "297 km ESE of Katobu, Indonesia",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+      "sourceTimestamp": "2027-01-01T07:57:01.222Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9qi",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.0 - southeast of the Loyalty Islands",
+      "summary": "southeast of the Loyalty Islands",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
+      "sourceTimestamp": "2027-01-01T06:54:15.215Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9qg",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.1 - Macquarie Island region",
+      "summary": "Macquarie Island region",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
+      "sourceTimestamp": "2027-01-01T06:44:49.406Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
     {
       "id": "signal:earthquake:usgs-us7000u9p8",
       "origin": "public-signal",
@@ -31,7 +83,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
       "sourceTimestamp": "2026-12-31T22:47:42.370Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -44,7 +96,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
       "sourceTimestamp": "2026-12-31T13:02:45.928Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -57,7 +109,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
       "sourceTimestamp": "2026-12-31T11:37:04.620Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -70,7 +122,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
       "sourceTimestamp": "2026-12-31T06:44:19.787Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -83,7 +135,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
       "sourceTimestamp": "2026-12-31T04:49:38.826Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -96,7 +148,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
       "sourceTimestamp": "2026-12-31T02:17:00.127Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -109,7 +161,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu",
       "sourceTimestamp": "2026-12-31T02:06:04.773Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -122,7 +174,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn",
       "sourceTimestamp": "2026-12-31T00:36:12.002Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -135,7 +187,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
       "sourceTimestamp": "2026-12-30T21:24:59.949Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -148,7 +200,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
       "sourceTimestamp": "2026-12-30T20:41:46.170Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -161,7 +213,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
       "sourceTimestamp": "2026-12-30T20:25:18.091Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -174,7 +226,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
       "sourceTimestamp": "2026-12-30T19:56:50.098Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -187,7 +239,20 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
       "sourceTimestamp": "2026-12-30T18:23:02.959Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9rj",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.7 - 178 km SE of Gizo, Solomon Islands",
+      "summary": "178 km SE of Gizo, Solomon Islands",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rj",
+      "sourceTimestamp": "2026-12-30T16:48:36.025Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -200,7 +265,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
       "sourceTimestamp": "2026-12-30T15:26:58.186Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -213,7 +278,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
       "sourceTimestamp": "2026-12-30T14:11:07.320Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -226,7 +291,20 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
       "sourceTimestamp": "2026-12-30T13:08:41.538Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9rh",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.5 - West Chile Rise",
+      "summary": "West Chile Rise",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rh",
+      "sourceTimestamp": "2026-12-30T09:09:54.030Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -239,7 +317,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
       "sourceTimestamp": "2026-12-30T04:22:47.732Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -252,7 +330,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
       "sourceTimestamp": "2026-12-30T03:48:10.847Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -265,85 +343,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
       "sourceTimestamp": "2026-12-30T02:14:09.215Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u99t",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.9 - South Sandwich Islands region",
-      "summary": "South Sandwich Islands region",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t",
-      "sourceTimestamp": "2026-12-29T23:12:44.433Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u983",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.0 - 103 km W of Lata, Solomon Islands",
-      "summary": "103 km W of Lata, Solomon Islands",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983",
-      "sourceTimestamp": "2026-12-29T17:01:53.715Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u984",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.5 - Bonin Islands, Japan region",
-      "summary": "Bonin Islands, Japan region",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u984",
-      "sourceTimestamp": "2026-12-29T16:59:05.709Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u97x",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.5 - Bonin Islands, Japan region",
-      "summary": "Bonin Islands, Japan region",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97x",
-      "sourceTimestamp": "2026-12-29T16:03:36.896Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u97g",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.3 - 48 km E of ‘Ohonua, Tonga",
-      "summary": "48 km E of ‘Ohonua, Tonga",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g",
-      "sourceTimestamp": "2026-12-29T13:17:42.426Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u96k",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.6 - 167 km SSW of Severo-Kuril’sk, Russia",
-      "summary": "167 km SSW of Severo-Kuril’sk, Russia",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
-      "sourceTimestamp": "2026-12-29T08:59:11.106Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -356,7 +356,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
       "sourceTimestamp": "2026-12-19T11:11:00.000Z",
-      "capturedAt": "2026-12-31T23:53:20.746Z",
+      "capturedAt": "2027-01-01T15:21:57.063Z",
       "status": "pending",
       "reviewNote": ""
     }
