@@ -1,7 +1,7 @@
 {
   "schema": "phi.watchtower.discovery-cache.v1",
   "version": 1,
-  "generatedAt": "2027-01-01T15:21:57.063Z",
+  "generatedAt": "2027-01-02T00:08:06.279Z",
   "status": "ok",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson",
       "status": "ok",
       "accepted": 25,
-      "checkedAt": "2027-01-01T15:21:57.063Z"
+      "checkedAt": "2027-01-02T00:08:06.279Z"
     },
     {
       "id": "eonet",
@@ -18,10 +18,101 @@
       "url": "https://eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&status=open&days=14&limit=100",
       "status": "ok",
       "accepted": 1,
-      "checkedAt": "2027-01-01T15:21:57.063Z"
+      "checkedAt": "2027-01-02T00:08:06.279Z"
     }
   ],
   "candidates": [
+    {
+      "id": "signal:earthquake:usgs-us7000u9tn",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.4 - 80 km WNW of Kirakira, Solomon Islands",
+      "summary": "80 km WNW of Kirakira, Solomon Islands",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+      "sourceTimestamp": "2027-01-01T22:43:33.385Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9td",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.9 - 202 km NW of Oula Xiuma, China",
+      "summary": "202 km NW of Oula Xiuma, China",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+      "sourceTimestamp": "2027-01-01T21:47:52.440Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9t8",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.5 - 8 km SSE of Piedecuesta, Colombia",
+      "summary": "8 km SSE of Piedecuesta, Colombia",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8",
+      "sourceTimestamp": "2027-01-01T21:16:51.422Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9t0",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 5.2 - 117 km SSE of Pangai, Tonga",
+      "summary": "117 km SSE of Pangai, Tonga",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+      "sourceTimestamp": "2027-01-01T20:35:32.406Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9sy",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.5 - 9 km N of Coihueco, Chile",
+      "summary": "9 km N of Coihueco, Chile",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+      "sourceTimestamp": "2027-01-01T19:55:14.614Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9sx",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.5 - 92 km SE of Vilyuchinsk, Russia",
+      "summary": "92 km SE of Vilyuchinsk, Russia",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+      "sourceTimestamp": "2027-01-01T19:43:41.417Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
+    {
+      "id": "signal:earthquake:usgs-us7000u9si",
+      "origin": "public-signal",
+      "signalType": "earthquake",
+      "title": "M 4.5 - south of the Fiji Islands",
+      "summary": "south of the Fiji Islands",
+      "sourceName": "USGS Earthquake Feed",
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si",
+      "sourceTimestamp": "2027-01-01T17:39:09.120Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
+      "status": "pending",
+      "reviewNote": ""
+    },
     {
       "id": "signal:earthquake:usgs-us7000u9qy",
       "origin": "public-signal",
@@ -31,7 +122,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
       "sourceTimestamp": "2027-01-01T08:21:52.777Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -44,7 +135,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
       "sourceTimestamp": "2027-01-01T07:57:01.222Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -57,7 +148,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
       "sourceTimestamp": "2027-01-01T06:54:15.215Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -70,7 +161,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
       "sourceTimestamp": "2027-01-01T06:44:49.406Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -83,7 +174,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
       "sourceTimestamp": "2026-12-31T22:47:42.370Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -96,7 +187,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
       "sourceTimestamp": "2026-12-31T13:02:45.928Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -109,7 +200,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
       "sourceTimestamp": "2026-12-31T11:37:04.620Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -122,7 +213,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
       "sourceTimestamp": "2026-12-31T06:44:19.787Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -135,7 +226,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
       "sourceTimestamp": "2026-12-31T04:49:38.826Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -148,7 +239,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
       "sourceTimestamp": "2026-12-31T02:17:00.127Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -161,7 +252,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu",
       "sourceTimestamp": "2026-12-31T02:06:04.773Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -174,7 +265,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn",
       "sourceTimestamp": "2026-12-31T00:36:12.002Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -187,7 +278,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
       "sourceTimestamp": "2026-12-30T21:24:59.949Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -200,7 +291,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
       "sourceTimestamp": "2026-12-30T20:41:46.170Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -213,7 +304,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
       "sourceTimestamp": "2026-12-30T20:25:18.091Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -226,7 +317,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
       "sourceTimestamp": "2026-12-30T19:56:50.098Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -239,7 +330,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
       "sourceTimestamp": "2026-12-30T18:23:02.959Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -252,98 +343,7 @@
       "sourceName": "USGS Earthquake Feed",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rj",
       "sourceTimestamp": "2026-12-30T16:48:36.025Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u9df",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.6 - 28 km S of Palaióchora, Greece",
-      "summary": "28 km S of Palaióchora, Greece",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
-      "sourceTimestamp": "2026-12-30T15:26:58.186Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u9d9",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.6 - 11 km N of Cortes, Philippines",
-      "summary": "11 km N of Cortes, Philippines",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
-      "sourceTimestamp": "2026-12-30T14:11:07.320Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u9d2",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina",
-      "summary": "50 km WNW of San Antonio de los Cobres, Argentina",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
-      "sourceTimestamp": "2026-12-30T13:08:41.538Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u9rh",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 4.5 - West Chile Rise",
-      "summary": "West Chile Rise",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rh",
-      "sourceTimestamp": "2026-12-30T09:09:54.030Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u9ay",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.1 - 88 km S of Lata, Solomon Islands",
-      "summary": "88 km S of Lata, Solomon Islands",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
-      "sourceTimestamp": "2026-12-30T04:22:47.732Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u9an",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.0 - West Chile Rise",
-      "summary": "West Chile Rise",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
-      "sourceTimestamp": "2026-12-30T03:48:10.847Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
-      "status": "pending",
-      "reviewNote": ""
-    },
-    {
-      "id": "signal:earthquake:usgs-us7000u9ah",
-      "origin": "public-signal",
-      "signalType": "earthquake",
-      "title": "M 5.1 - 13 km SSE of Aomori, Japan",
-      "summary": "13 km SSE of Aomori, Japan",
-      "sourceName": "USGS Earthquake Feed",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
-      "sourceTimestamp": "2026-12-30T02:14:09.215Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     },
@@ -356,7 +356,7 @@
       "sourceName": "NASA EONET wildfire catalog",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
       "sourceTimestamp": "2026-12-19T11:11:00.000Z",
-      "capturedAt": "2027-01-01T15:21:57.063Z",
+      "capturedAt": "2027-01-02T00:08:06.279Z",
       "status": "pending",
       "reviewNote": ""
     }
